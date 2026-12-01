@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { experiences, isOngoing } from '../data/experience.js'
 
 const LOGO_FALLBACK = {
+  'umass-ials': 'UM',
   fidelity: 'FI',
   breakthrough: 'BT',
   commonwealth: 'CM',

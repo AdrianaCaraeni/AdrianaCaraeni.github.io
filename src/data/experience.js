@@ -3,6 +3,23 @@
  */
 export const experiences = [
   {
+    id: 'umass-ials',
+    company: 'UMass Amherst, Institute for Applied Life Sciences (IALS)',
+    roleTitle: 'Venture Development Catalyst',
+    dateRange: 'Oct – Dec 2026',
+    industry: 'Entrepreneurship',
+    rolesLine: 'VENTURE DEVELOPMENT',
+    description: '',
+    bulletPoints: [
+      'Mapped and prioritized customer segments for an early-stage venture, ranking target customers by need, accessibility, and willingness to pay.',
+      "Conducted market sizing (TAM/SAM/SOM) analysis to estimate the venture's addressable market and commercial potential.",
+      "Developed a Business Model Canvas outlining the venture's value proposition, customer segments, revenue streams, and key partnerships.",
+      "Audited and refined the venture's financial model, correcting errors and updating projections to improve accuracy for funding conversations.",
+    ],
+    logo: '/umass_amherst_logo.webp',
+    website: 'https://www.umass.edu/ials/',
+  },
+  {
     id: 'fidelity',
     company: 'Fidelity Investments',
     roleTitle: 'Full Stack Software Engineer Intern',
