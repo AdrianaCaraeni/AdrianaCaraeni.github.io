@@ -28,12 +28,12 @@ export const aboutEducation = [
     location: 'Amherst, MA',
     gpa: '3.9+',
     honors: [
-      'Rising Researcher, excelling in research, scholarship, & creative activity',
       'First Place in the ACM Student Research Competition',
       'Won the Northeast Intercollegiate Sales Competition',
       'NCWIT Collegiate Award National Nominee',
       'Goldwater Scholarship 2025 UMass Nominee',
       "Chancellor's Award Scholarship (4×)",
+      'UMass Rising Researcher Fall 2026',
       'Crowley-Nowick Scholarship (2×)',
       'Phi Kappa Phi Inductee',
       '175+ credits',
