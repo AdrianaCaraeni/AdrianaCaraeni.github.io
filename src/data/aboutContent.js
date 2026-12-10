@@ -28,6 +28,7 @@ export const aboutEducation = [
     location: 'Amherst, MA',
     gpa: '3.9+',
     honors: [
+      'Rising Researcher 2026, for excelling in research, scholarship, and creative activity',
       'First Place in the ACM Student Research Competition',
       'Won the Northeast Intercollegiate Sales Competition',
       'NCWIT Collegiate Award National Nominee',
